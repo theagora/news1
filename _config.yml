@@ -1,8 +1,8 @@
 # Site settings
 title: NEWS⓵
 description: "AGORA 合众社"
-baseurl: "/news1"
-url: "https://theagora.github.io"
+# baseurl: "/news1"
+# url: "https://theagora.github.io"
 logo: "/assets/img/logo.png"
 copyright: "Agora Community"
 
@@ -33,10 +33,10 @@ social:
     url: https://twitter.com/agoradao
   - title: reddit
     url: https://reddit.com/u/agoradao
-  - title: slack
-    url: https://agora-republic.slack.com
   - title: github
-    url: https://github.com/agorahub
+    url: https://github.com/agora0
+  - title: slack
+    url: https://agora0.slack.com
 
 # Build settings
 markdown: kramdown
